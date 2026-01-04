@@ -64,5 +64,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on how to contribute to th
 
 ## License
 
-[Add license information here]
+AnalytiX Protocol is licensed under the MIT License. See LICENSE file for details.
+
+**Note:** This license applies to the protocol code. Analyst predictions, user data, and platform content may have different licensing terms.
 

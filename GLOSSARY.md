@@ -50,7 +50,8 @@ Off-chain service that processes and indexes on-chain data for API access.
 
 ## J
 
-[Add terms starting with J]
+### JSON
+JavaScript Object Notation, the data format used by AnalytiX APIs.
 
 ## K
 
@@ -60,7 +61,7 @@ A cryptographic key pair (public/private) used for signing transactions on Solan
 ## L
 
 ### Leaderboard
-A ranking of analysts based on their scores.
+A ranking of analysts based on their credibility scores and other metrics.
 
 ## M
 
@@ -90,7 +91,8 @@ The display name chosen by an analyst (analysts can remain pseudonymous).
 
 ## Q
 
-[Add terms starting with Q]
+### Quorum
+The minimum participation threshold required for governance votes to be valid.
 
 ## R
 
@@ -136,13 +138,13 @@ Real-time communication protocol used for live event streaming from the AnalytiX
 
 ## X
 
-[Add terms starting with X]
+[No terms starting with X at this time]
 
 ## Y
 
-[Add terms starting with Y]
+[No terms starting with Y at this time]
 
 ## Z
 
-[Add terms starting with Z]
+[No terms starting with Z at this time]
 
